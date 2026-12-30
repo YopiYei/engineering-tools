@@ -104,6 +104,14 @@ TOOLS = [
     ),
     Tool(
         "Reinforced Concrete",
+        "Diseño de Vigas — Simplemente Reforzadas",
+        "pages/structural/beam_singly_reinforced.py",
+        ":material/straighten:",
+        "Flexural design and check of singly reinforced rectangular beams.",
+        "Park & Paulay, §4.1.1-4.1.2 (pp. 65-80)",
+    ),
+    Tool(
+        "Reinforced Concrete",
         "COLUMN — Análisis Momento–Curvatura",
         "pages/structural/column_mphi.py",
         ":material/query_stats:",

@@ -31,6 +31,7 @@ tests/                  # tests de la lógica de cálculo
 | Reinforced Concrete | Concrete Stress-Strain, Column Axial Response | |
 | Reinforced Concrete | Shrinkage Cracking | Gilbert (1992), ACI Structural Journal 89(2) |
 | Reinforced Concrete | Moment-Curvature | Park & Paulay, Fig. 6.6; Mander et al. (1988) |
+| Reinforced Concrete | Diseño de Vigas — Simplemente Reforzadas | Park & Paulay, §4.1.1-4.1.2 (pp. 65-80) |
 | Reinforced Concrete | COLUMN — Análisis Momento–Curvatura | Mander (1984), Research Report 84-2, §7.4.2; Soesianawati (1986) |
 
 ## Cómo agregar una herramienta
